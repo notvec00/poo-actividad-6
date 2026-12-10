@@ -32,7 +32,6 @@ El archivo `contactos.txt` se crea (si no existe) en la misma carpeta del progra
 Código en archivo `.py`
 - [`crud_contactos.py`](Actividad6_py/crud_contactos.py) — clases `Contacto`, `ArchivoContactos` y `VentanaPrincipal`
 - [`contactos.txt`](Actividad6_py/contactos.txt) — archivo de texto de ejemplo
-- [`actividad6_poo.ipynb`](Actividad6_py/actividad6_poo.ipynb) — versión para Google Colab (interfaz con ipywidgets)
 
 Interfaz de usuario
 - [`Ventana principal`](Interfaz/principal.png)
@@ -47,7 +46,7 @@ Diagramas
 - [`Diagrama de casos de uso`](Diagramas/casos_uso.png)
 
 ## Notebook (Google Colab)
-🔗 [Ver notebook en Colab](https://colab.research.google.com/github/notvec00/poo-actividad-6/blob/main/Actividad6_py/actividad6_poo.ipynb)
+🔗 [Ver notebook en Colab](https://colab.research.google.com/drive/1kk_QgGYmcXLeMi1OGBqJHAPkmgyBMLV6?usp=sharing)
 
 ## PDF
 - [`PDF con código, interfaz y diagramas`](Actividad6_py/actividad6_poo.pdf)
